@@ -126,3 +126,7 @@ This dashboard can be used by:
 ## 📣 Conclusion
 This project represents a **real-world healthcare analytics solution** built using Power BI and modern BI practices.  
 It is suitable for **Data Analyst and BI Analyst roles**, especially in healthcare and health-tech companies.
+
+## Author
+Harini S 
+Data Analytics Portfolio Project
